@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio5</title>
+    <script type="text/javascript">
+        window.onload = function () {
+            let select = document.querySelector("select")
+            let container = document.createElement("div")
+            document.body.appendChild(container)
+
+            select.addEventListener("change", function () {
+                container.innerHTML = '<h1>${select.options[select.selectedIndex].text}</h1>'
+            })
+        }
+    </script>
+</head>
+<body>
+    <select name="texto">
+        <option value="text1">Texto1</option>
+        <option value="text2">Texto2</option>
+        <option value="text3">Texto3</option>
+        <option value="text4">Texto4</option>
+    </select>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio3_SobrinoAsier</title>
+    <script>
+        class Coordenada{
+            constructor(x,y){
+                this.x = x;
+                this.y = y;
+            }
+            toString(){
+                return "Coordenada(x: " + this.x + ", y: " + this.y + ")";
+            }
+        }
+
+        var coords = [];
+        window.onload = () =>{
+            var lista = "<ol>";
+            var listaSuma = "<ul>";
+            var maxX = null;
+            var maxY = null;
+
+            for(var i = 0;i<4;i++){
+                //Prompt coordenadas
+                coords.push(new Coordenada(
+                    parseInt(prompt("Coordenada " + (i+1) + ": Introduce eje x")),
+                    parseInt(prompt("Coordenada " + (i+1) + ": Introduce eje y"))
+                ));
+
+                //Crear lista
+                lista += "<li>" + coords[i] + "</li>";
+
+                //Calculo de coordenada mayor
+                if(maxX == null || coords[i].x > maxX.x)
+                    maxX = coords[i];
+
+                if(maxY == null || coords[i].y > maxY.y)
+                    maxY = coords[i];
+
+                //Suma de coordenadas (formato lista)
+                listaSuma += "<li>Suma de " + coords[i] + ": " + (coords[i].x+coords[i].y) +"</li>";
+            }
+
+            document.body.innerHTML += lista + "</ol>";
+            document.body.innerHTML += listaSuma + "</ul>";
+            document.body.innerHTML += "<p>Coordenada con mayor X: " + maxX.toString() + "</p>";
+            document.body.innerHTML += "<p>Coordenada con mayor Y: " + maxY.toString() + "</p>";
+        }
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

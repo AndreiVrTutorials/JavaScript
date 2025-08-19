@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Algo simple</title>
+    <script type="text/javascript">
+        //EJERCICIO 1: hola mundo 7 veces, cada uno en un h diferente
+        for(var i =0 ; i<7; i++){
+            document.write("<h"+i+">" + "Hola mundo" + "</h" + i + ">")
+        }
+
+        //EJERCICIO 2: preguntamos nombre
+        var nombre = prompt("¿Cual es tu nombre?")
+        document.write("Hola " + nombre)
+        
+        //EJERCICIO 3: alerta cookies
+        alert("Cookies")
+        if (confirm ("Estas seguro?")){
+            alert("Si")
+        }alert("No")
+
+        //EJERCICO 4: pide un numero y multiplicalo por 6
+        var numero = prompt("Dame un numero y lo multiplico por 6")
+        document.write("El resultado de " + numero + " por 6 es " + numero*6 )
+
+        //EJERCICIO 5: pide otro numero y multiplicalo por otro
+        var numero2 = prompt("Segundo numero")
+        var numero3 = prompt("Tercer numero")
+        document.write("Multiplicacion " + numero2 + " * " + numero3 + " = " + numero2*numero3)
+
+        //EJERCICIO 6: Calcular el perimetro de un cuadrado
+        document.write("Perimetro de un cuadrado de lado " + numero + " es " + numero*4)
+
+        //EJERCICIO 7:  Sumar los dos primeros numeros y multiplicar los otros dos
+        num1 = prompt("Num1")
+        num2 = prompt("Num2")
+        num3 = prompt("Num3")
+        num4 = prompt("Num4")
+        suma = num1 + num2
+        multiplicacion = num3 * num4
+        document.write("Suma num1 y num2 " + suma)
+        document.write("Multiplicacion num3 y num4 " + multiplicacion)
+
+        //EJERCICIO 8: calcula sobra
+        precio = prompt("Precio articulo")
+        entrega = prompt("Cantidad entrega cliente")
+        sobra = precio - entrega
+        document.write("Te sobra : " + sobra)
+        
+        
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

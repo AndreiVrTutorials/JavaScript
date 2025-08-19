@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EjercicioExamen3</title>
+    <script type="text/javascript">
+        /*Desarrollar un programa pida 8 datos y los introduzca en un vector/array de 4 elementos 
+        coordenada (crea una clase coordenada). Una vez realizado esto nos mostrará:  - 
+        Listado de todas las coordenadas. - - 
+        Suma de todos los pares de coodenadas. 
+        Qué coordenada tiene el mayor valor de x y cual el mayor valor de y. 
+        */
+        class Coordenada{
+            constructor(x,y){
+                this.x=x
+                this.y=y
+            }
+        }
+        let coordenadas = []
+        function pedirCoord(){
+            coordenadas = []
+            for(let i=0; i<4;i++){
+                let x = parseFloat(prompt("Introduce valor X para la coordenada  " + (i+1) + " :"))
+                let y = parseFloat(prompt("Introduce valor Y para la coordenada " + (i+1) + " :"))
+                coordenadas.push(new Coordenada(x,y))
+            }
+            mostrarCoordenadas()
+        }
+        function mostrarCoordenadas(){
+            let listado = document.getElementById("lista")
+            listado.innerHTML = "<h3>Coordenadas introducidas: </h3>"
+
+            coordenadas.forEach(function(coord,index){
+                listado.innerHTML += "Coordenada " +(index +1) + " : ( " + coord.x + " ," + coord.y + " )</p>" 
+            })
+        }
+        function sumaCoordenadas(){
+            let sumX = 0
+            let sumaY = 0
+            for(let i = 0; i<coordenadas.length; i++){
+                sumX += coordenadas[i].x
+                sumaY += coordenadas[i].y
+            }
+            document.getElementById("suma").innerHTML = "Suma total coordenadas es: (" + sumX + " ," + sumaY +" )"
+        }
+        function mayorCoord(){
+            let maxX = coordenadas[0].x
+            let maxY = coordenadas[0].y
+            let coordMaxX = coordenadas[0]
+            let coordMaxY = coordenadas[0]
+
+            for(i=0; i<coordenadas.length; i++){
+                if(coordenadas[i].x > maxX){
+                    maxX = coordenadas[i].x
+                    coordMaxX = coordenadas[i]
+                }
+                if(coordenadas[i].y > maxY){
+                    maxY = coordenadas[i].y
+                    coordMaxY = coordenadas[i]
+                }
+            }
+            document.getElementById("mayor").innerHTML = 
+                "Maximo de X: (" + coordMaxX.x + " ,"+ coordMaxX.y + ")" +
+                "Maximo de Y: (" + coordMaxY.x + " ," + coordMaxY.y + ")"
+        }
+    </script>
+</head>
+<body>
+    <button onclick="pedirCoord()">Intruduce coordenadas</button>
+    <button onclick="sumaCoordenadas()">Suma coordenadas</button>
+    <button onclick="mayorCoord()">Coordenada mayor</button>
+    <div id="lista"></div>
+    <p id="suma"></p>
+    <p id="mayor"></p>
+</body>
+</html>

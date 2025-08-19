@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RepetimosExamen</title>
+    <script type="text/javascript">
+        /*Solicita a un usuario qué tabla de multiplicar quiere visualizar. Se realizará dicha tabla 
+        pero con un formato especial. En cada casilla de la tabla html generada habrá input 
+        type=text y dentro el valor en cuestión. 
+        */
+        window.onload = function (){
+            var numero = parseFloat(prompt("Introduzca un numero"))
+            //generacion de la tabla
+            var tabla = "<table border='1'>"
+               for(let i = 1; i<=10;i++){
+                 tabla+="<tr>" + campo(numero) + campo(i) + campo(numero*i) + "</tr>"
+                }
+            document.body.innerHTML += tabla + "</table>"
+        }
+        function campo(valor){
+            return "<td>Valor: <input type='text' value='" + valor + "'></td>"
+        }
+    </script>
+</head>
+<body>
+
+</body>
+</html>

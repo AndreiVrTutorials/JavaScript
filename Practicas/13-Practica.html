@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EjerciciosEspecificos</title>
+    <script type="text/javascript">
+        /*Realiza un formulario que pida dos coordenadas x,y , y una distancia que queremos mover 
+        ambas coordenadas. Al pulsar en el botón de mover, mostrará las coordenadas x,y después de 
+        sumarle la distancia deseada a cada una de las coordenadas. 
+        */
+        function moverCoordenada (){
+            var X = parseFloat(document.getElementById("x").value)
+            var Y = parseFloat(document.getElementById("y").value)
+            var Dis = parseFloat(document.getElementById("distancia").value)
+
+            var Xmovida = X + Dis
+            var Ymovida = Y + Dis
+
+            document.getElementById("resultado").innerHTML = "Coordenada movida: (" + Xmovida + " ," + Ymovida + " )"          
+        }
+    </script>
+</head>
+<body>
+    <p>X: <input type="text" id="x"></p>
+    <p>T: <input type="text" id="y"></p>
+    <p>Distancia: <input type="text" id="distancia"></p>
+    <button onclick="moverCoordenada()">Mover</button>
+    <p id="resultado"></p>
+</body>
+</html>

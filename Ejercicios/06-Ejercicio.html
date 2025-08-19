@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script type="text/javascript">
+        //a) Realizar un programa que lea por teclado dos números, si el primero es mayor al segundo 
+        //informar su suma y diferencia, en caso contrario informar el producto y la división del 
+        //primero respecto al segundo. 
+        num1 = parseFloat(prompt("Ingrese el primer número:"));
+        num2 = parseFloat(prompt("Ingrese el segundo número:"));
+        if(num1 >num2){
+            suma = num1 + num2
+            window.onload = function() {
+            document.getElementById('lanzar_alerta').onclick = function () {
+            alert('Suma y diferencia');
+            }
+        }
+        }else{
+            window.onload = function() {
+            document.getElementById('lanzar_alerta').onclick = function () {
+            alert('Producto y division');
+            }
+        }
+        }
+
+    </script>
+</head>
+<body>
+    <span id="lanzar_alerta">Clic aqu&iacute;</span>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script type="text/javascript">
+        /*Ejercicio 11. Estructura repetitiva (while). 
+        a) Realizar un programa que imprima 25 términos de la serie 11 - 22 - 33 - 44, etc. (No se 
+        piden valores por teclado).  
+        b) Mostrar los múltiplos de 8 hasta el valor 500. Debe aparecer en pantalla 8 -16 -24, etc. 
+        */
+        // lo hacemos con for (hecho en clase con for)
+
+        //A)
+        for(let i = 1; i < 25; i++ ){
+           var serie = 11*i
+           document.write(serie + " - ")
+        }
+        //B)
+        for(i=1;i<500;i++){
+            var serie2= 8*i
+            document.write(serie2 + " - ")
+        }
+        // A)2
+        let serie = [];
+        for (let i = 1; i <= 25; i++) {
+            serie.push(11 * i);
+        }
+        document.write("Serie 11 - 22 - 33 - ...:<br>" + serie.join(" - ") + "<br><br>");
+
+        // B)2
+        let multiplosDe8 = [];
+        for (let i = 8; i <= 500; i += 8) {
+            multiplosDe8.push(i);
+        }
+        document.write("Múltiplos de 8 hasta 500:<br>" + multiplosDe8.join(" - "));
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio7</title>
+    <script type="text/javascript">
+        function contarCaracteres (){
+            caracteres = document.getElementById("textarea")
+            contador = document.getElementById("total")
+            resta = 100 - caracteres.value.length
+            contador.textContent = "Puedes escribir hasta " + resta +  " caracteres adicionales"
+        }
+        
+    </script>
+</head>
+<body>
+    <h2>Caracteres</h2>
+    <p id="total">Puedes escribir hasta 100 caracteres</p>
+    <textarea  id="textarea" maxlength="100" onkeyup="contarCaracteres()"></textarea>
+</body>
+</html>

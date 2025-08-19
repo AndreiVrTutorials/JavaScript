@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio8</title>
+    <script type="text/javascript">
+        /*Realiza el siguiente formulario de tal manera que al pulsar en el botón de Enviar 
+        genere un objeto con los datos del formulario y muestre en la parte inferior de la web, 
+        “Mensaje enviado correctamente con los siguientes datos: nombre, apellido y correo”. Cuando 
+        entra en cada casilla del formulario aparecerá de un color diferentes para destacar que está 
+        realizándose una inserción. 
+        */
+        class Persona{
+            constructor (nombre, apellidos, correo){
+                this.nombre = nombre
+                this.apellidos = apellidos
+                this.correo = correo
+            }
+            mostrar(){
+                return "Mensaje enviado correctamente con los siguientes datos: " + this.nombre + " " + this.apellidos + " " + this.correo
+            }
+        }
+        function cambiarColor(p, color){
+            p.style.backgroundColor = color 
+        }
+        function enviar(){
+            var nombre = document.getElementById("nombre").value 
+            var apellidos = document.getElementById("apellidos").value 
+            var correo = document.getElementById("correo").value
+            usuario = new Persona(nombre, apellidos, correo)
+            document.getElementById("mensaje").innerHTML = usuario.mostrar()
+
+        }
+    </script>
+</head>
+<body>
+    <p>Nombre: <input type="text" id="nombre" onfocus="cambiarColor(this,'red')" onblur="cambiarColor(this,'white')"></p>
+    <p>Apellidos: <input type="text" id="apellidos" onfocus="cambiarColor(this,'red')" onblur="cambiarColor(this,'white')"></p>
+    <p>Coreo electronico: <input type="text" id="correo" onfocus="cambiarColor(this,'red')" onblur="cambiarColor(this,'white')"></p>
+    <button value="enviar" onclick="enviar()">Enviar</button>
+    <p id="mensaje"></p>
+</body>
+</html>

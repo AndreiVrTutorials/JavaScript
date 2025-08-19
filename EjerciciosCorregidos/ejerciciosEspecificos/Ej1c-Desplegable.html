@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+    <script type="text/javascript">        
+        window.onload = function() {
+            document.getElementById("desplegable").onchange = cambiarColorDesplegable;
+        }
+        
+        function cambiarColorDesplegable(evento) {
+            var color = evento.target.options[evento.target.selectedIndex].value;
+            document.body.style.backgroundColor = color;
+        }
+    </script>
+</head>
+<body>
+      <select id="desplegable">
+          <option value="white">Defecto</option>
+          <option value="green">Verde</option>
+          <option value="red">Rojo</option>
+          <option value="yellow">Amarillo</option>
+      </select>
+</body>
+</html>

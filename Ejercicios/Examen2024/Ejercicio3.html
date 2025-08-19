@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script type="text/javascript">
+        class Coordenada {
+            constructor(x, y) {
+                this.x = x;
+                this.y = y;
+            }
+        }
+        
+        function capturarCoordenadas() {
+            coordenadas = [];
+            for (let i = 0; i < 4; i++) {
+                let x = parseFloat(prompt("Introduce el valor de X para la coordenada " + (i + 1) + ":"));
+                let y = parseFloat(prompt("Introduce el valor de Y para la coordenada " + (i + 1) + ":"));
+                coordenadas.push(new Coordenada(x, y));
+            }
+            mostrarCoordenadas();
+        }
+        
+        function mostrarCoordenadas() {
+            let listado = document.getElementById("listado");
+            listado.innerHTML = "<h3>Listado de Coordenadas</h3>";
+            coordenadas.forEach(function(coord, index) {
+                listado.innerHTML += "<p>Coordenada " + (index + 1) + ": (" + coord.x + ", " + coord.y + ")</p>";
+            });
+        }
+        
+        coordenadas = [];
+        
+        function calcularSuma() {
+            let sumaX = 0;
+            let sumaY = 0;
+            for (let i = 0; i < coordenadas.length; i++) {
+                sumaX += coordenadas[i].x;
+                sumaY += coordenadas[i].y;
+            }
+            document.getElementById("suma").innerText = "Suma total de X: " + sumaX + ", Suma total de Y: " + sumaY;
+        }
+        
+        function encontrarMaximos() {
+            let maxX = coordenadas[0];
+            let maxY = coordenadas[0];
+            
+           for (let i = 1; i < coordenadas.length; i++) {
+                if (coordenadas[i].x > maxX.x) {
+                    maxX = coordenadas[i];
+                }
+                if (coordenadas[i].y > maxY.y) {
+                    maxY = coordenadas[i];
+                }
+            }
+            
+            document.getElementById("maximos").innerText = 
+                "Mayor X: (" + maxX.x + ", " + maxX.y + ") | Mayor Y: (" + maxY.x + ", " + maxY.y + ")";
+        }
+    </script>
+</head>
+<body>
+    <button onclick="capturarCoordenadas()">Ingresar Coordenadas</button>
+    <button onclick="calcularSuma()">Calcular Suma</button>
+    <button onclick="encontrarMaximos()">Encontrar Máximos</button>
+
+    <div id="listado"></div>
+    <p id="suma"></p>
+    <p id="maximos"></p>
+</body>
+</html>

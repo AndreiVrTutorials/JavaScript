@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script type="text/javascript">
+        // hola mundo 7 veces, cada uno en un h diferente
+        for(i=0;i<7;i++){
+            document.write("<h"+i+">"+"Hola Mundo"+"</h"+i+">")
+        }
+        alert("Hola Mundo")//sale una ventanita
+        if(confirm("Estas seguro?")){//devuele un boleano
+            alert("Si")
+        }else{alert("No")
+        }
+        //var nombre = prompt("Cual es tu nombre?","Andrei")
+        nombre = prompt("Cual es tu nombre?")
+        document.write("Hola " + nombre)
+
+        //numero = prompt("Dame un numero y te lo multiplico por 5")
+        numero=parseInt(prompt("Dame un numero y te lo multiplico por 5"))//parseint convierte a numero
+        //document.write("El resultado es: " + (numero*5))//texto concatenado a un numero, es un texto. si ponemos parentesis hace primero la operacio y luego concatena
+        numero2=numero*5
+        document.write("El resultado es: " +numero2)
+        
+        </script>
+   
+</head>
+<body>
+    
+</body>
+</html>

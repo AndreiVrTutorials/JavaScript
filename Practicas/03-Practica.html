@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colores!!!</title>
+    <script type="text/javascript">
+        window.onload = function(){
+            let parrafos = document.getElementsByTagName("p")
+            for(i=0; i<parrafos.length; i++){
+                parrafos[i].onmouseover =cambiarColor
+            }
+        }
+        function cambiarColor(){
+            let colorSeleccionado = document.getElementsByName("color")[0].value    
+            this.style.backgroundColor = colorSeleccionado
+        }
+    </script>
+</head>
+<body>
+    <select name="color">
+        <option value="red">Rojo</option>
+        <option value="blue">Azul</option>
+        <option value="green">Verde</option>
+    </select>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aspernatur iure odio iste voluptatibus! Quis temporibus consequuntur, magni placeat dolores natus quia ipsum reprehenderit quo quasi, commodi illum officia, eius minus.</p>
+    <p>Aperiam ipsam, corporis, maxime ex iste itaque repellendus aliquid dignissimos ducimus accusantium est. Voluptas molestias esse maiores praesentium accusantium minima, porro possimus nostrum numquam iusto aut rerum nobis beatae optio!</p>
+    <p>Magnam, optio! Eaque eveniet facilis eligendi optio deserunt? Cupiditate, aliquam accusantium dolores culpa voluptatum possimus eius excepturi assumenda laborum id odio nihil omnis debitis facilis? Beatae maxime dignissimos iste nisi.</p>
+    <p>Fuga odit mollitia sit doloremque ab animi qui laboriosam nemo, ea sequi quas eaque velit temporibus rerum asperiores optio ex cumque ipsum similique quaerat iste et illo repellendus! Qui, velit?</p>
+    <p>Accusantium beatae esse porro excepturi minima recusandae commodi velit necessitatibus, ut repudiandae distinctio autem omnis id! Voluptatem minus corrupti, dolores neque illum labore, culpa hic tempore, dolore nihil numquam et.</p>
+    <p>Voluptate repellendus officia modi molestias consequuntur. Ipsam deserunt tenetur nesciunt non inventore placeat voluptatem saepe minus at quibusdam qui sequi repudiandae, dolorum consectetur accusamus perferendis sit deleniti eos voluptate eius!</p>
+    <p>Natus quasi earum, explicabo rerum vel fugit? Ad, at voluptatum eum magnam itaque porro accusantium impedit minima quia ipsum deleniti dolor magni vitae quo maiores nisi molestias officiis. Doloremque, magnam.</p>
+    <p>Quo quis vero odio ea minima. Unde velit et vel harum recusandae quia impedit vero fugit, ea consequuntur, sunt officiis. Obcaecati, dolores? Soluta impedit nisi consequuntur saepe placeat harum dolorum.</p>
+    <p>Reiciendis, quos porro non sit impedit doloribus rerum repudiandae magni incidunt tempora, fugit mollitia veritatis. Laboriosam, alias fugiat deleniti id eum a optio earum distinctio totam pariatur soluta rerum aliquam.</p>
+    <p>Odit voluptatum fuga ea, asperiores cum eaque reiciendis laboriosam possimus minima, perspiciatis a laudantium est nihil, placeat ex facere architecto! Autem, quam quibusdam. Officiis vitae alias eum enim, velit distinctio.</p>
+</body>
+</html>

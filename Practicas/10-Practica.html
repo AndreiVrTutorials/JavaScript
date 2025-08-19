@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EjerciciosEspecificos</title>
+    <script type="text/javascript">
+        /*Ejercicio 3. Tenemos tres párrafos y un radio button que marca el tipo de alineación que 
+        queremos: Izquierda, Derecha, Centro o Justificada. Según seleccionemos una opción u otra lo 
+        párrafos pasarán a tener esa justificación. 
+        */
+        function cambioAlineacion(opcionElegida){
+            let parrafos = document.getElementsByTagName("p")
+            for(i=0; i<parrafos.length; i++){
+                parrafos[i].style.textAlign = opcionElegida.value
+            }
+        }
+    </script>
+</head>
+<body>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nobis, aliquam? Beatae, deleniti. Delectus debitis quod facere similique provident numquam nihil. Nihil obcaecati ducimus minus, neque numquam voluptate delectus sequi tempora?</p>
+    <p>Fugit autem deleniti harum dolorum nesciunt saepe voluptatibus in eligendi beatae. Tempora laborum laudantium corrupti expedita. Ut corporis, molestias consectetur blanditiis earum ipsam vero aperiam iure ab quibusdam sit et?</p>
+    <p>Modi voluptatum cum cumque iste voluptatibus dolores placeat temporibus repudiandae cupiditate. Facere repellat tempora perspiciatis asperiores qui fugit minus dignissimos voluptates, officiis officia sint voluptatibus cupiditate sunt reprehenderit natus odio.</p>
+    <label><input type="radio" name="alineacion" value="left" checked onclick="cambioAlineacion(this)">Izquierda</label> 
+    <label><input type="radio" name="alineacion" value="center" onclick="cambioAlineacion(this)">Centro</label>
+    <label><input type="radio" name="alineacion" value="justify" onclick="cambioAlineacion(this)">Justificado</label>
+    <label><input type="radio" name="alineacion" value="right" onclick="cambioAlineacion(this)">Derecha</label>
+
+</body>
+</html>

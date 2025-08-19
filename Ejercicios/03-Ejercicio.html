@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 3</title>
+    <script type="text/javascript">
+        window.onload = function() {
+            radios = document.getElementsByName('alineacion');
+            for ( i = 0; i < radios.length; i++) {
+                radios[i].onChange = cambiarAlineacion
+            }
+        }
+
+        function cambiarAlineacion() {
+            parrafos = document.getElementsByTagName('p')
+            for (i = 0; i < parrafos.length; i++) {
+                parrafos[i].style.textAlign = this.value
+            }
+        }
+    </script>
+</head>
+<body>
+    <h2>Selecciona la alineación del texto:</h2>
+    <input type="radio" name="alineacion" value="left" onchange="cambiarAlineacion"> Izquierda
+    <input type="radio" name="alineacion" value="right" onchange="cambiarAlineacion"> Derecha
+    <input type="radio" name="alineacion" value="center" onchange="cambiarAlineacion"> Centro
+    <input type="radio" name="alineacion" value="justify" onchange="cambiarAlineacion"> Justificado
+
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Neque, dolorem obcaecati!</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro aliquid sint vero.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nesciunt tempore architecto </p>
+</body>
+</html>

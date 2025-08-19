@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EjerciciosEspecificos</title>
+    <script type="text/javascript">
+        /*Ejercicio 8. Realiza el siguiente formulario de tal manera que al pulsar en el botón de Enviar 
+        genere un objeto con los datos del formulario y muestre en la parte inferior de la web, 
+        “Mensaje enviado correctamente con los siguientes datos: nombre, apellido y correo”. Cuando 
+        entra en cada casilla del formulario aparecerá de un color diferentes para destacar que está 
+        realizándose una inserción. 
+        */
+       function Persona (nombre, apellidos, correo){
+            this.nombre = nombre
+            this.apellidos=apellidos
+            this.correo = correo
+
+            this.mostrar = function mostrarDatos(){
+                return "Mensaje enviado correctamente con los siguientes datos: " + this.nombre+ " " + this.apellidos + " " + this.correo
+            }
+
+        }
+        function elegido(componente,color){
+            componente.style.backgroundColor = color
+        }
+        function botonEnviar(){
+            var nombre = document.getElementById("nombre").value 
+            var apellidos = document.getElementById("apellidos").value
+            var correo = document.getElementById("correo").value
+
+            usuario = new Persona(nombre,apellidos,correo)
+            document.getElementById("enviar").innerHTML = usuario.mostrar()
+        }
+
+    </script>
+</head>
+<body>
+    <p>Nombre: <input type="text" id="nombre" onfocus="elegido(this,'red')" onblur="elegido(this,'white')"></p>
+    <p>Apellidos: <input type="text" id="apellidos" onfocus="elegido(this,'red')" onblur="elegido(this,'white')"></p>
+    <p>Correo: <input type="text" id="correo" onfocus="elegido(this,'red')" onblur="elegido(this,'white')"></p>
+
+    <p><button value="Enviar" onclick="botonEnviar()">Enviar</button></p>
+    <p id="enviar"></p>
+</body>
+</html>

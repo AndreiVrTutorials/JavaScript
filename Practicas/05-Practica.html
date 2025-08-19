@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio2 examen</title>
+    <script type="text/javascript">
+        function cambiarColor(p,color){
+            p.style.backgroundColor = color
+        }
+        function cambioParrafo(){
+            parrafo = document.querySelectorAll("p")
+            parrafo.forEach(function(p, index) {
+                p.textContent = "Parrafo " + (index + 1)
+            })
+        }
+    </script>
+</head>
+<body>
+    <p onmouseover="cambiarColor(this,'blue')" onmouseout="cambiarColor(this,'white')">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Id veniam aliquid quibusdam sit, soluta ipsam quo inventore non iure eius modi corporis amet! Maxime inventore veritatis possimus accusantium quo cupiditate.</p>
+    <p onmouseover="cambiarColor(this,'blue')" onmouseout="cambiarColor(this,'white')">Eligendi illo officiis praesentium ab tempora laborum cum hic doloremque quisquam similique fugiat sit voluptates natus, est voluptatibus laboriosam maiores consectetur reiciendis, quia error explicabo eos ea ipsam laudantium? Enim.</p>
+    <p onmouseover="cambiarColor(this,'blue')" onmouseout="cambiarColor(this,'white')">Soluta perferendis eos possimus vel architecto? Pariatur cumque deleniti ex autem odio tenetur, laboriosam non amet dicta numquam placeat eos ipsa est nobis aliquam architecto ipsam expedita doloribus. In, voluptate.</p>
+    <p onmouseover="cambiarColor(this,'blue')" onmouseout="cambiarColor(this,'white')">Sint officia quam voluptatum ipsam corrupti totam at amet sit incidunt doloribus accusamus reprehenderit repudiandae, quasi rem quaerat autem officiis a repellat! Harum voluptatibus nostrum iusto consectetur, praesentium quidem perferendis.</p>
+    <p onmouseover="cambiarColor(this,'blue')" onmouseout="cambiarColor(this,'white')">Impedit autem praesentium ab consequatur culpa maxime vitae recusandae architecto, doloribus exercitationem aliquam distinctio! Neque doloremque iure consequuntur? Excepturi labore incidunt impedit sapiente dolore enim magnam ipsum velit eius facere.</p>
+    <p onmouseover="cambiarColor(this,'blue')" onmouseout="cambiarColor(this,'white')">Cum aspernatur repellat velit ut, obcaecati corporis? Saepe officia nam unde adipisci minus ullam voluptate inventore aperiam facilis culpa laboriosam dignissimos nemo, totam modi corrupti voluptas eaque quis sint debitis.</p>
+    <p onmouseover="cambiarColor(this,'blue')" onmouseout="cambiarColor(this,'white')">Consequuntur rerum, fuga inventore ratione sequi eos. Distinctio provident, sunt hic itaque, maiores non exercitationem aut excepturi at iusto dolores ipsum assumenda mollitia voluptatem minima illum voluptatibus deleniti ducimus laborum?</p>
+    <p onmouseover="cambiarColor(this,'blue')" onmouseout="cambiarColor(this,'white')">Exercitationem autem assumenda, ab, libero laborum asperiores quibusdam vel similique, consequuntur architecto rem omnis delectus inventore? Consequuntur, ex iusto eos alias ut praesentium minima nemo? Optio eos accusantium praesentium animi.</p>
+    <p onmouseover="cambiarColor(this,'blue')" onmouseout="cambiarColor(this,'white')">Culpa laboriosam at recusandae ad, explicabo beatae veniam rem doloribus amet ipsum deserunt eligendi ut iste aperiam. Pariatur sed ducimus accusamus optio nihil itaque numquam? Facilis sit ad at quos?</p>
+    <p onmouseover="cambiarColor(this,'blue')" onmouseout="cambiarColor(this,'white')">Delectus iusto eos ad, consequatur at fugit illo doloribus nemo accusantium, quasi quos velit ipsam aspernatur et cum ea alias! Illum adipisci corporis nostrum, blanditiis amet animi quidem assumenda. Architecto.</p>
+    <button onclick="cambioParrafo()">Cambio a numero</button>
+
+</body>
+</html>

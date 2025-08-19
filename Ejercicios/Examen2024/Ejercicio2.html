@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script type="text/javascript">
+        function cambioColor(p, color){
+            p.style.backgroundColor = color
+        }
+        function reemplazoParrafos(){
+            parragrafo = document.querySelectorAll("p");
+            parragrafo.forEach(function (p, index)  {
+                p.textContent = index + 1
+            })
+
+        }
+    </script>
+</head>
+<body>
+    <p onmouseover="cambioColor(this, 'yellow')" onmouseout="cambioColor(this, 'white')">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Nesciunt dolore odio quis est laborum ratione tempora quam asperiores nemo, beatae rerum maiores, consectetur tenetur ipsum necessitatibus. Ut odio error iste?</p>
+    <p onmouseover="cambioColor(this, 'yellow')" onmouseout="cambioColor(this, 'white')">Tempore inventore, nostrum eos vero voluptas unde! Animi totam consectetur harum pariatur earum error quibusdam, sequi possimus amet quam ut aspernatur, laudantium, cumque at vero eaque ab? Beatae, eius repellendus.</p>
+    <p onmouseover="cambioColor(this, 'yellow')" onmouseout="cambioColor(this, 'white')">Saepe eligendi ipsam ratione. Ad itaque, totam quia vel vitae quis porro temporibus magnam, quasi obcaecati voluptatibus aspernatur, doloribus fugit eos consectetur. Iure, magnam consequatur! Consequatur aliquam delectus distinctio possimus.</p>
+    <p onmouseover="cambioColor(this, 'yellow')" onmouseout="cambioColor(this, 'white')">Nesciunt atque esse similique ipsum sunt culpa, tempore, eum aliquid nobis unde animi est amet rem iure nihil tempora, minima inventore? Eius dignissimos corrupti maiores assumenda distinctio sed illo nobis.</p>
+    <p onmouseover="cambioColor(this, 'yellow')" onmouseout="cambioColor(this, 'white')">Repellat facilis necessitatibus voluptas et voluptatibus. Deserunt voluptate ullam unde facere blanditiis. Architecto, aliquid quae commodi eveniet placeat maxime repellendus. Nisi ab aspernatur, ex nulla odio fugiat reiciendis vel libero!</p>
+    <p onmouseover="cambioColor(this, 'yellow')" onmouseout="cambioColor(this, 'white')">Expedita, perspiciatis harum voluptate provident deserunt quod labore itaque cupiditate laborum perferendis dolor nemo minima mollitia dolore natus ad ipsum exercitationem consectetur, nesciunt commodi aperiam earum dignissimos obcaecati. Magnam, quia?</p>
+    <p onmouseover="cambioColor(this, 'yellow')" onmouseout="cambioColor(this, 'white')">Esse dolorem atque ullam. Pariatur maiores nulla, eos consequatur eveniet repellendus tempore dicta quod voluptas, debitis eum ipsum dignissimos impedit at earum, qui libero porro molestias cupiditate. Repellendus, perspiciatis! Saepe!</p>
+    <p onmouseover="cambioColor(this, 'yellow')" onmouseout="cambioColor(this, 'white')">Voluptates praesentium maxime esse totam eius quaerat facilis vel illo aut eaque maiores placeat quos, libero autem dolor illum adipisci quo! Nam, illum! Voluptas a, magnam quos natus rem cumque!</p>
+    <p onmouseover="cambioColor(this, 'yellow')" onmouseout="cambioColor(this, 'white')">Labore nulla dolorum optio quibusdam fugit asperiores eius iure a, alias cupiditate, vitae, numquam quidem? Dolor eius vitae laboriosam voluptate error, molestias eveniet repudiandae dignissimos totam expedita harum molestiae fugit.</p>
+    <p onmouseover="cambioColor(this, 'yellow')" onmouseout="cambioColor(this, 'white')">Eaque quibusdam dignissimos officia recusandae culpa ducimus delectus iusto atque reiciendis tempore enim perferendis quod cumque natus facere porro ea minus aliquam dolores, minima ab non! Natus nostrum magni voluptates?</p>
+    <button onclick="reemplazoParrafos()">Reemplaza los parrafos</button>
+
+</body>
+</html>

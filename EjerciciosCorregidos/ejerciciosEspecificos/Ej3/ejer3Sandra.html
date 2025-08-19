@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicios 3</title>
+    <script type="text/javascript">
+        
+       /* window.onload=function(){
+            const radios = document.getElementsByName("alineacion");
+
+            for (let i = 0; i<radios.length ; i++ ){
+                radios[i].onchange= cambioAlineacion;
+            }
+
+        }*/
+
+       /* Primera forma
+        function cambioAlineacion(){
+            let parrafos = document.getElementsByTagName("p");
+            let radios = document.getElementsByName("alineacion");
+            let alineacionSeleccionada = "";
+            
+            for (let i = 0; i < radios.length; i++) {
+                console.log(i);
+                if (radios[i].checked) {
+                    alineacionSeleccionada = radios[i].value;
+                    break;
+                }
+            }
+
+            for (let i = 0; i < parrafos.length; i++){
+            /*    if (alineacionSeleccionada == "left"){
+                    parrafos[i].style.textAlign = "left"
+                }else if (alineacionSeleccionada == "right"){
+                    parrafos[i].style.textAlign = "right"
+                } else if (alineacionSeleccionada == "center") {
+                    parrafos[i].style.textAlign = "center";
+                } else if (alineacionSeleccionada == "justify") {
+                    parrafos[i].style.textAlign = "justify";
+                }*/
+                /*parrafos[i].style.textAlign = alineacionSeleccionada;
+
+            }*/
+           // Segunda forma
+            function cambioAlineacion(opcionElegida){
+                let parrafos = document.getElementsByTagName("p");
+                for (let i = 0; i < parrafos.length; i++)
+                {
+                    parrafos[i].style.textAlign = opcionElegida.value
+                }
+            }
+
+        
+
+
+
+    </script>
+</head>
+<body>
+    <h2>Selecciona la alineación:</h2>
+    <label><input type="radio" name="alineacion" value="left" checked onchange="cambioAlineacion(this)"> Izquierda</label>
+    <label><input type="radio" name="alineacion" value="right" onchange="cambioAlineacion(this)"> Derecha</label>
+    <label><input type="radio" name="alineacion" value="center" onchange="cambioAlineacion(this)"> Centro</label>
+    <label><input type="radio" name="alineacion" value="justify" onchange="cambioAlineacion(this)"> Justificada</label>
+    
+<br>
+    <p >Lorem ipsum dolor sit amet consectetur adipisicing elit. Ad fuga cupiditate optio odio facere repellat iure mollitia sint quod. Quod natus rerum praesentium, possimus quam asperiores veniam dolores quibusdam numquam.</p>
+    <p >Quia sit cumque necessitatibus laborum. Animi labore voluptatem similique laudantium natus consequatur adipisci tempora facere tempore, molestias eius nisi perspiciatis quaerat veritatis quis iusto beatae. Quae est ullam asperiores ipsum.</p>
+    <p ">Vel ipsam dignissimos, necessitatibus, saepe, inventore aliquam rerum explicabo voluptate officia itaque asperiores quis eius? Quos eos animi sit vitae quod natus, non, at tempore recusandae ex laudantium beatae sed?</p>
+
+
+</body>
+</html>

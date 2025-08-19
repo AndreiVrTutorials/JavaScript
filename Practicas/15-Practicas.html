@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RepetimosExamen</title>
+    <script type="text/javascript">
+        /*Genera 10 párrafos de texto aleatorio. Cuando el ratón se sitúe por encima de uno de 
+        ellos se cambiará el color de fondo de ese párrafo a otro color y cuando el ratón salga de 
+        la zona del párrafo volverá a tener fondo blanco. 
+        Además colocarás un botón debajo de todos los párrafos que al pulsar en él se sustituirá 
+        cada párrafo por un número correlativo empezando por 1, es decir, párrafo 1 se sustituye 
+        por el texto 1, párrafo 2 por el texto 2, …. Párrafo 10 por el texto 10. 
+        */
+        function cambiarColor(p,color){
+            p.style.backgroundColor = color
+        }
+        function sustituirParrafos(){
+            let parrafos = document.querySelectorAll("p")
+            parrafos.forEach(function (p, index) {
+               p.textContent= "Parrafo " + (index+1)
+            })
+        }
+    </script>
+</head>
+<body>
+    <p onmouseover="cambiarColor(this,'blue')" onmouseout="cambiarColor(this,'white')">Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusantium sit libero, est deserunt saepe eius minima commodi. Maiores aspernatur, hic porro aliquid rem dolorum voluptatum quisquam ut inventore. Velit, vitae.</p>
+    <p onmouseover="cambiarColor(this,'blue')" onmouseout="cambiarColor(this,'white')">Similique veniam rem sapiente fuga. Nobis repellendus perspiciatis laborum sit maxime, excepturi, aspernatur quo ratione odio, placeat molestias sunt quos nostrum perferendis cupiditate officiis explicabo officia magnam possimus fugit quam?</p>
+    <p onmouseover="cambiarColor(this,'blue')" onmouseout="cambiarColor(this,'white')">Alias, quaerat repellendus impedit voluptatibus ratione corrupti magnam iste officia deleniti reprehenderit expedita labore animi ipsa sequi aspernatur numquam harum ex aliquid aliquam sunt quam ut! Temporibus sequi unde enim.</p>
+    <p onmouseover="cambiarColor(this,'blue')" onmouseout="cambiarColor(this,'white')">Porro illo reiciendis sequi suscipit cupiditate alias repudiandae totam adipisci blanditiis, et nobis corrupti tempore aut illum incidunt assumenda itaque placeat, ipsa enim nihil aliquam iste inventore! Animi, a enim.</p>
+    <p onmouseover="cambiarColor(this,'blue')" onmouseout="cambiarColor(this,'white')">Nisi, dignissimos. Asperiores dolor quasi id vitae explicabo iure exercitationem ab veritatis, perspiciatis blanditiis quibusdam voluptatibus. Iusto ipsam quam, dicta rem, illum quisquam numquam, architecto aliquam eos possimus labore nemo.</p>
+    <p onmouseover="cambiarColor(this,'blue')" onmouseout="cambiarColor(this,'white')">Cum aliquam quam repellat laboriosam voluptates saepe exercitationem nihil! Labore vel ad quisquam id! Reiciendis, nesciunt ipsa. Dolorum odit repellendus dolorem quasi quaerat, magnam molestias incidunt culpa consequatur animi quia?</p>
+    <p onmouseover="cambiarColor(this,'blue')" onmouseout="cambiarColor(this,'white')">Tempora architecto obcaecati odit quasi cumque? Et quod ratione assumenda, laborum impedit magni cupiditate expedita accusamus dolores eum autem maxime aliquid, maiores, repellat necessitatibus porro similique consectetur sint. Recusandae, hic!</p>
+    <p onmouseover="cambiarColor(this,'blue')" onmouseout="cambiarColor(this,'white')">Eius natus autem illum tenetur ullam obcaecati, blanditiis corrupti aut dignissimos adipisci. Fugit officiis architecto omnis distinctio deleniti! Totam rerum nulla ab esse veritatis sequi in ut sed qui aperiam.</p>
+    <p onmouseover="cambiarColor(this,'blue')" onmouseout="cambiarColor(this,'white')">Ratione, quod autem architecto sit vitae reiciendis dolor iste placeat officiis et error dolore voluptates sapiente provident natus! Quibusdam error aliquam adipisci facilis dolores culpa. Architecto eveniet nostrum fuga nihil.</p>
+    <p onmouseover="cambiarColor(this,'blue')" onmouseout="cambiarColor(this,'white')">Blanditiis pariatur dicta praesentium magni sequi fugit reiciendis, quidem, vel ipsum voluptates cumque molestias saepe libero, dolore natus nemo sed explicabo eum totam! Explicabo laudantium placeat illo! Sed, natus quia.</p>
+    <button onclick="sustituirParrafos()">Cambiar parrafos</button>
+
+</body>
+</html>

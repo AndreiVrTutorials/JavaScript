@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio2_SobrinoAsier</title>
+    <script>
+        window.onload = () => {
+            //Funcionalidad parrafos
+            var parr = document.getElementsByTagName("p");
+            for (var i = 0; i < 10; i++) {
+                parr[i].addEventListener("mouseenter", (e) => {
+                    e.target.style.backgroundColor = "red";
+                });
+                parr[i].addEventListener("mouseleave", (e) => {
+                    e.target.style.backgroundColor = "white";
+                });
+            }
+            
+            //Funcionalidad boton
+            document.getElementById("sustituir").addEventListener("click", () => {
+                for (var i = 0; i < 10; i++) {
+                    parr[i].innerHTML = "Texto" + (i + 1);
+                }
+            });
+        }
+    </script>
+</head>
+
+<body>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Id sequi officia enim eligendi facilis ipsa labore ipsam
+        quo mollitia illum non quos exercitationem sit excepturi odit delectus fuga, fugit veritatis?</p>
+    <p>Expedita laboriosam necessitatibus fugiat iure deleniti amet molestias, sed consequuntur quae obcaecati aliquam
+        eaque maxime mollitia dolorum magnam cupiditate odit asperiores aliquid quia, aut ad. Quas aperiam sunt tenetur
+        tempora.</p>
+    <p>Quos, debitis consequatur mollitia rem ad in exercitationem illum perspiciatis. Ipsum earum est blanditiis, autem
+        perferendis, cum nam distinctio, voluptates sapiente quibusdam modi recusandae dolores. Corporis facilis ullam
+        dicta sequi!</p>
+    <p>Dolorem commodi necessitatibus ullam ut, iusto voluptatem, repellat dolores praesentium a aliquid magnam rem?
+        Atque perspiciatis amet vitae, eos dignissimos praesentium doloribus eum, quos perferendis deserunt dolorem,
+        quasi ipsum minima?</p>
+    <p>Assumenda, corporis, deleniti cupiditate nesciunt, hic voluptate quas perferendis aliquam eligendi velit natus?
+        Dolor corrupti officia perferendis ipsam assumenda perspiciatis iusto velit aperiam! Odio laudantium sequi ab
+        nam, neque accusantium.</p>
+    <p>Facere magni et magnam perferendis eaque recusandae adipisci consectetur id labore consequatur odio aut sequi
+        animi excepturi molestiae fugiat est cum at odit iure, incidunt tenetur nemo. Sit, veniam eligendi.</p>
+    <p>Qui commodi ipsa quibusdam nemo laboriosam necessitatibus aliquid quaerat eaque beatae dolore tenetur praesentium
+        numquam magnam voluptatem deserunt, aut eos modi molestiae repellendus, voluptatum esse asperiores nesciunt
+        autem. Doloremque, voluptates!</p>
+    <p>Deleniti omnis dignissimos itaque quod facilis explicabo aliquid eligendi eum nesciunt id, non iure enim, totam
+        quisquam quo quasi temporibus iusto voluptatum voluptas veritatis sed cumque! Est neque voluptas sunt.</p>
+    <p>Sequi vero voluptatibus provident sed magni. Asperiores repellendus hic reprehenderit, voluptatibus sequi id
+        eligendi praesentium aliquam omnis magnam eos ullam, assumenda minus reiciendis placeat molestiae quis odio non
+        dolorem impedit.</p>
+    <p>Quasi excepturi ad fugiat at, accusamus dolores saepe praesentium quo totam quibusdam distinctio magni odit enim,
+        illum nisi maxime placeat obcaecati explicabo esse commodi modi? Dignissimos numquam est architecto hic!</p>
+    <input type="button" value="Sustituir" id="sustituir">
+</body>
+
+</html>

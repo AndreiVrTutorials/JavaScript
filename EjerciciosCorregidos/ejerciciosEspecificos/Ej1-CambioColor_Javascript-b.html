@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>JavaScript</title>
+    <script type="text/javascript">
+        function cambiarColor(e) {
+            document.body.style.backgroundColor = e;
+        }
+
+    </script>
+</head>
+
+<body>
+    <select name="ab" id="form" onchange="cambiarColor(this.value)">
+        <option value="white">Por defecto</option>
+        <option value="blue">Azul</option>
+        <option value="yellow">Amarillo</option>
+        <option value="red">Rojo</option>
+        <option value="black">Negro</option>
+        <option value="orange">Naranja</option>
+    </select>
+</body>
+
+</html>
